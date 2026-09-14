@@ -1,1 +1,1 @@
-# NIST-Constrained-LST-Provably-Random-Image-Encryption
+# MEHCM: Memory-Enhanced Grayscale and RGB Image Encryption
